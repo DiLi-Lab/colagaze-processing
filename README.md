@@ -68,6 +68,28 @@ dataset$download ()
 * compute dwell time on stimuli and skipping rate for content words and function words: `dwell_time_skip_rate_report.py`
 
 
+# Citation
+
+If you use CoLAGaze or the accompanying preprocessing and
+analysis code in your research, please cite the following paper:
+
+```bibtex
+@inproceedings{bondar2025colagaze,
+  author    = {Bondar, Anna and Reich, David Robert and J{\"a}ger, Lena Ann},
+  title     = {CoLAGaze: A Corpus of Eye Movements for Linguistic Acceptability},
+  year      = {2025},
+  booktitle = {Proceedings of the 2025 Symposium on Eye Tracking Research and Applications},
+  publisher = {Association for Computing Machinery},
+  series    = {ETRA '25},
+  articleno = {9},
+  numpages  = {9},
+  doi       = {10.1145/3715669.3723120},
+  url       = {https://doi.org/10.1145/3715669.3723120}
+}
+```
+
+
+
 
 
 
